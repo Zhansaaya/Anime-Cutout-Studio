@@ -1,0 +1,50 @@
+{
+  "_comment": "Реестр моделей. Файлы весов НЕ входят в проект: их кладут в эту папку вручную или скачивают на Этапе 2 только из указанного источника с проверкой SHA-256.",
+  "models": [
+    {
+      "id": "isnet_anime",
+      "name": "ISNet-Anime (SkyTNT anime-segmentation)",
+      "role": "Основная сегментация аниме-персонажа",
+      "file": "isnetis.onnx",
+      "source_url": "https://huggingface.co/skytnt/anime-seg/resolve/a0a563c41338cbe0d23dfb4bfc3e243c518e5768/isnetis.onnx",
+      "source_page": "https://huggingface.co/skytnt/anime-seg",
+      "revision": "a0a563c41338cbe0d23dfb4bfc3e243c518e5768",
+      "sha256": "f15622d853e8260172812b657053460e20806f04b9e05147d49af7bed31a6e99",
+      "size_mb": 176,
+      "license": "Apache-2.0",
+      "runtime": "onnxruntime",
+      "stage": 2,
+      "license_note": "The skytnt/anime-seg model card states apache-2.0; confirm the weight-file licence with the author before commercial redistribution.",
+      "sha256_note": "Verified on download; a file with a different hash is rejected."
+    },
+    {
+      "id": "u2net",
+      "name": "U²-Net (rembg ONNX)",
+      "role": "Дополнительная сегментация / резервная модель",
+      "file": "u2net.onnx",
+      "source_url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx",
+      "source_page": "https://github.com/xuebinqin/U-2-Net",
+      "revision": "rembg v0.0.0 release asset",
+      "sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+      "sha256_note": "Verified on download; a file with a different hash is rejected.",
+      "size_mb": 168,
+      "license": "Apache-2.0 (веса), MIT (ONNX-упаковка rembg)",
+      "runtime": "onnxruntime",
+      "stage": 2
+    },
+    {
+      "id": "sam2_1_hiera_small",
+      "name": "SAM 2.1 Hiera Small (Meta)",
+      "role": "Клик-выделение и трекинг персонажа между кадрами",
+      "file": "sam2.1_hiera_small.pt",
+      "source_url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_small.pt",
+      "source_page": "https://github.com/facebookresearch/sam2",
+      "revision": "SAM 2.1 (2024-09-28)",
+      "sha256": null,
+      "size_mb": 184,
+      "license": "Apache-2.0",
+      "runtime": "pytorch",
+      "stage": 3
+    }
+  ]
+}

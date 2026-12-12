@@ -1,0 +1,19 @@
+# Anime Cutout Studio — зависимости (Этапы 1–2)
+# Рекомендуемый Python: 3.11 или 3.12 (64-bit)
+
+PySide6>=6.6,<7          # интерфейс
+opencv-python>=4.8       # декодирование видео, обработка кадров
+numpy>=1.24
+psutil>=5.9              # точная информация о RAM
+
+# Разработка / тесты
+pytest>=7
+
+# ONNX Runtime ставится отдельно в install.bat, потому что у него есть
+# взаимоисключающие варианты:
+#   onnxruntime            — CPU (по умолчанию)
+#   onnxruntime-directml   — видеокарта через DirectML (install_gpu.bat)
+#   onnxruntime-gpu        — NVIDIA CUDA (нужны CUDA и cuDNN)
+#
+# Следующие этапы (пока НЕ ставить):
+#   torch + sam2        — Этап 3 (трекинг SAM 2.1)
